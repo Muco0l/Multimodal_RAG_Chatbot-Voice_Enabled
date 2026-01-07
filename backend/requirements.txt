@@ -1,0 +1,13 @@
+fastapi
+uvicorn[standard]
+python-dotenv
+python-multipart
+lxml # Dependency for unstructured
+# --- Notebook Libraries ---
+unstructured[all-docs] 
+langchain
+langchain-community
+langchain-openai
+# --- New Vector Store ---
+pinecone-client
+langchain-pinecone
